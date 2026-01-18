@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+
+# Logs
+logs/
+*.log
+
+# Test runs and screenshots
+automation_runs/
+screenshots/
+data/
+scraped_tabs/
+
+# Training data (can be regenerated)
+training_data/
+neural_network/training_data/
+
+# Models - include the trained model for easy setup
+# If model is too large, uncomment below and use git-lfs or releases
+# models/*.pt
+!models/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Credentials and secrets
+*.env
+.env.*
+secrets.json
+credentials.json
+

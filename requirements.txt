@@ -1,0 +1,23 @@
+# UNIMIB AI Bot - Requirements
+# Install: pip install -r requirements.txt
+
+# Web Scraping
+selenium>=4.15.0
+webdriver-manager>=4.0.1
+beautifulsoup4>=4.12.0
+
+# HTTP Requests
+requests>=2.31.0
+
+# AI/ML (Semantic Matching)
+sentence-transformers>=2.2.0
+torch>=2.0.0
+scikit-learn>=1.3.0
+
+# Data Processing
+numpy>=1.24.0
+
+# Optional: For faster torch on CPU
+# --extra-index-url https://download.pytorch.org/whl/cpu
+# torch --index-url https://download.pytorch.org/whl/cpu
+
